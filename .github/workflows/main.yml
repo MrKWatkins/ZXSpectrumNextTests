@@ -14,7 +14,7 @@ on:
 
 env:
   # git release tag of desired sjasmplus version
-  SJASMPLUS_VERSION: v1.24.0
+  SJASMPLUS_VERSION: v1.24.1
 
 # Cancel superseded runs on the same ref.
 concurrency:
